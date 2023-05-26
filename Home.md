@@ -1,6 +1,7 @@
-# Welcome to the SlimGenerator wiki!
+# Overview of the project
 
-## Overview of the project
+Welcome to the SlimGenerator wiki!  
+
 SlimGenerator is a Python script which makes the scaffolding of a MySQL/MariaDB database and creates all the base classes to implement LCRUD functions for a Slim Framework 4 standard skeleton project.  
 I uses an approach with templates and tag substituion trying to keep the approach flexible and easy.  
 Actually the script is in it's early development but it has all the basic functions enabled.   
